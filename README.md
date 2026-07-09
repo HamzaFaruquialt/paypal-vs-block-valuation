@@ -41,7 +41,7 @@ Complete. Phases 1–5 finished (data pipeline, ratio analysis, relative valuati
 **Phase 5:** Synthesized the analysis into a one-page analyst-style recommendation memo with a clear verdict.
 
 ## Key Finding
-On headline multiples, Block trades at a ~7x premium to PayPal on trailing P/E. Once normalized for Bitcoin distortion using EV/Gross Profit, that gap narrows to ~1.4x — suggesting most of the apparent overvaluation is a Bitcoin accounting artifact, not genuine mispricing. Block's smaller residual premium is reasonably justified given its improving margin trajectory, while PayPal's discount reflects a mature, slowing-growth profile rather than being mispriced.
+On headline multiples, Block trades at a ~7x premium to PayPal on trailing P/E. Once normalized for Bitcoin distortion using EV/Gross Profit, that gap narrows to ~1.4x. This suggests most of the apparent overvaluation is a Bitcoin accounting artifact, not genuine mispricing. Block's smaller residual premium is reasonably justified given its improving margin trajectory, while PayPal's discount reflects a mature, slowing-growth profile rather than being mispriced.
 
 ## Recommendation
 Hold / neutral on both names. Once the Bitcoin distortion is removed, the two companies are valued similarly and neither is clearly mispriced — the market is pricing both about right. The choice between them comes down to investor preference: Block for growth with higher volatility, PayPal for stability and predictable cash generation.
