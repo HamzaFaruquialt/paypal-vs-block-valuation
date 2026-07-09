@@ -7,10 +7,10 @@ A comparative equity valuation analyzing whether the market's valuation gap betw
 Phases 1–4 complete. Recommendation memo (Phase 5) in progress.
 
 ## Dashboard Preview
-![Gross Margin Trends](page1.png)
-![Bitcoin Distortion](page2.png)
-![Valuation Multiples](page3.png)
-![Key Finding](page4.png)
+![Gross Margin Trends](page%201.png)
+![Bitcoin Distortion](page%202.png)
+![Valuation Multiples](page%203.png)
+![Key Finding](page%204.png)
 
 **[View Full Dashboard (PDF)](PayPal_vs_Block_Dashboard.pdf)**
 
