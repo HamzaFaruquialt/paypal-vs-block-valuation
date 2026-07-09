@@ -4,7 +4,7 @@
 A comparative equity valuation analyzing whether the market's valuation gap between PayPal (PYPL) and Block (XYZ) is justified by their underlying financial fundamentals, or if one is mispriced relative to the other.
 
 ## Status
-Phases 1–4 complete. Recommendation memo (Phase 5) in progress.
+Complete. Phases 1–5 finished (data pipeline, ratio analysis, relative valuation, Power BI dashboard, and recommendation memo).
 
 ## Dashboard Preview
 | Gross Margin Trends | Bitcoin Distortion | Valuation Multiples | Key Finding |
@@ -12,6 +12,7 @@ Phases 1–4 complete. Recommendation memo (Phase 5) in progress.
 | ![](page%201.png) | ![](page%202.png) | ![](page%203.png) | ![](page%204.png) |
 
 **[View Full Dashboard (PDF)](Comparative%20Equity%20Valuation%20Financial%20Dashboard.pdf)**
+**[View Recommendation Memo (PDF)](Project2_Recommendation_Memo.pdf)**
 
 ## Tech Stack
 - PostgreSQL (data storage and querying)
@@ -27,6 +28,7 @@ Phases 1–4 complete. Recommendation memo (Phase 5) in progress.
 - `phase2_ratio_queries.sql` — profitability, growth, and liquidity ratio queries
 - `phase3_valuation_queries.sql` — relative valuation and Bitcoin normalization queries
 - `Comparative Equity Valuation Financial Dashboard.pdf` — Power BI dashboard export (4 pages)
+- `Project2_Recommendation_Memo.pdf` — analyst-style recommendation memo
 
 ## Methodology
 
@@ -36,8 +38,10 @@ Phases 1–4 complete. Recommendation memo (Phase 5) in progress.
 
 **Phase 4:** Built a 4-page Power BI dashboard visualizing gross margin trends, the Bitcoin revenue distortion, the full comps table, and the EV/Gross Profit normalization finding.
 
+**Phase 5:** Synthesized the analysis into a one-page analyst-style recommendation memo with a clear verdict.
+
 ## Key Finding
 On headline multiples, Block trades at a ~7x premium to PayPal on trailing P/E. Once normalized for Bitcoin distortion using EV/Gross Profit, that gap narrows to ~1.4x — suggesting most of the apparent overvaluation is a Bitcoin accounting artifact, not genuine mispricing. Block's smaller residual premium is reasonably justified given its improving margin trajectory, while PayPal's discount reflects a mature, slowing-growth profile rather than being mispriced.
 
-## Next Steps
-- Recommendation memo (Phase 5): 1–2 page analyst-style buy/hold/avoid verdict
+## Recommendation
+Hold / neutral on both names. Once the Bitcoin distortion is removed, the two companies are valued similarly and neither is clearly mispriced — the market is pricing both about right. The choice between them comes down to investor preference: Block for growth with higher volatility, PayPal for stability and predictable cash generation.
